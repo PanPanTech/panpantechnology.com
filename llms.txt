@@ -5,10 +5,13 @@
 ## Primary Pages
 - [Home](https://www.panpantechnology.com/)
 - [Products](https://www.panpantechnology.com/products/)
+- [Product ACR-1290 Four-in-One Patrol Sweeper](https://www.panpantechnology.com/products/acr-1290/)
 - [Product ACR-1300 Outdoor Sweeper](https://www.panpantechnology.com/products/acr-1300/)
 - [Product ACR-1330 Outdoor Sweeper](https://www.panpantechnology.com/products/acr-1330/)
 - [Product ACR-1380 Outdoor Sweeper](https://www.panpantechnology.com/products/acr-1380/)
 - [Product ACR-1900 Outdoor Sweeper](https://www.panpantechnology.com/products/acr-1900/)
+- [Product ACR-2000 Autonomous Road Sweeper](https://www.panpantechnology.com/products/acr-2000/)
+- [Product ACR-2500 Autonomous Road Wash-Sweeper](https://www.panpantechnology.com/products/acr-2500/)
 - [Product ACR-0290](https://www.panpantechnology.com/products/acr-0290/)
 - [Product ACR-0520M](https://www.panpantechnology.com/products/acr-0520m/)
 - [Product ACR-0520P](https://www.panpantechnology.com/products/acr-0520p/)
