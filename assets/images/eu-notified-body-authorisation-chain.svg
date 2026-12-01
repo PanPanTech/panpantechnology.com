@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 560" role="img" aria-label="How an EU notified body gets its authority: EU law, national accreditation body, national notifying authority, notification through NANDO with a four-digit number, the notified body, and the manufacturer who signs the declaration and affixes CE. A test laboratory outside the EU supplies test reports to the notified body or the manufacturer.">
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M2 1L8 5L2 9" fill="none" stroke="#6a7386" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></marker>
+  </defs>
+  <rect width="760" height="560" fill="#f5f6f8"/>
+  <text x="30" y="32" font-family="IBM Plex Mono, monospace" font-size="11" fill="#9aa3b5" letter-spacing="2">WHERE A NOTIFIED BODY GETS ITS AUTHORITY</text>
+
+  <g font-family="Space Grotesk, sans-serif">
+    <rect x="40" y="56" width="380" height="58" rx="8" fill="#ffffff" stroke="#0b0f1a" stroke-width="1.2"/>
+    <text x="230" y="80" text-anchor="middle" font-size="15" font-weight="600" fill="#0b0f1a">EU law sets the rules</text>
+    <text x="230" y="100" text-anchor="middle" font-family="Instrument Sans, sans-serif" font-size="12" fill="#6a7386">RED 2014/53/EU · Machinery Regulation 2023/1230</text>
+
+    <rect x="40" y="140" width="380" height="58" rx="8" fill="#eef3fc" stroke="#0e5fd9" stroke-width="1.2"/>
+    <text x="230" y="164" text-anchor="middle" font-size="15" font-weight="600" fill="#0b0f1a">National accreditation body</text>
+    <text x="230" y="184" text-anchor="middle" font-family="Instrument Sans, sans-serif" font-size="12" fill="#6a7386">One per country · checks competence (ISO/IEC 17065)</text>
+
+    <rect x="40" y="224" width="380" height="58" rx="8" fill="#eef3fc" stroke="#0e5fd9" stroke-width="1.2"/>
+    <text x="230" y="248" text-anchor="middle" font-size="15" font-weight="600" fill="#0b0f1a">National notifying authority</text>
+    <text x="230" y="268" text-anchor="middle" font-family="Instrument Sans, sans-serif" font-size="12" fill="#6a7386">A ministry · authorises, restricts or withdraws</text>
+
+    <rect x="40" y="308" width="380" height="58" rx="8" fill="#eef3fc" stroke="#0e5fd9" stroke-width="1.2"/>
+    <text x="230" y="332" text-anchor="middle" font-size="15" font-weight="600" fill="#0b0f1a">Notification via NANDO</text>
+    <text x="230" y="352" text-anchor="middle" font-family="Instrument Sans, sans-serif" font-size="12" fill="#6a7386">Objection period · Commission assigns a 4-digit number</text>
+
+    <rect x="40" y="392" width="380" height="58" rx="8" fill="#e8f6f1" stroke="#0f6e56" stroke-width="1.2"/>
+    <text x="230" y="416" text-anchor="middle" font-size="15" font-weight="600" fill="#0b0f1a">Notified body</text>
+    <text x="230" y="436" text-anchor="middle" font-family="Instrument Sans, sans-serif" font-size="12" fill="#6a7386">Only for its listed law, articles and modules</text>
+
+    <rect x="40" y="476" width="380" height="58" rx="8" fill="#e8f6f1" stroke="#0f6e56" stroke-width="1.2"/>
+    <text x="230" y="500" text-anchor="middle" font-size="15" font-weight="600" fill="#0b0f1a">Manufacturer</text>
+    <text x="230" y="520" text-anchor="middle" font-family="Instrument Sans, sans-serif" font-size="12" fill="#6a7386">Signs the EU declaration · affixes CE · liable</text>
+
+    <rect x="500" y="392" width="220" height="58" rx="8" fill="#fdf1ea" stroke="#c2622d" stroke-width="1.2"/>
+    <text x="610" y="416" text-anchor="middle" font-size="15" font-weight="600" fill="#0b0f1a">Test laboratory</text>
+    <text x="610" y="436" text-anchor="middle" font-family="Instrument Sans, sans-serif" font-size="12" fill="#6a7386">Anywhere, incl. China · test reports</text>
+  </g>
+
+  <g stroke="#6a7386" stroke-width="1.3" fill="none">
+    <line x1="230" y1="114" x2="230" y2="136" marker-end="url(#a)"/>
+    <line x1="230" y1="198" x2="230" y2="220" marker-end="url(#a)"/>
+    <line x1="230" y1="282" x2="230" y2="304" marker-end="url(#a)"/>
+    <line x1="230" y1="366" x2="230" y2="388" marker-end="url(#a)"/>
+    <line x1="230" y1="450" x2="230" y2="472" marker-end="url(#a)"/>
+    <line x1="498" y1="421" x2="424" y2="421" stroke-dasharray="5 4" marker-end="url(#a)"/>
+    <path d="M610 450 V505 H424" stroke-dasharray="5 4" marker-end="url(#a)"/>
+  </g>
+  <g font-family="IBM Plex Mono, monospace" font-size="10.5" fill="#9aa3b5">
+    <text x="430" y="412">subcontract</text>
+    <text x="440" y="497">evidence</text>
+  </g>
+  <text x="500" y="80" font-family="Instrument Sans, sans-serif" font-size="12" fill="#3d4453">Accreditation = proof of competence.</text>
+  <text x="500" y="98" font-family="Instrument Sans, sans-serif" font-size="12" fill="#3d4453">Notification = legal authority.</text>
+  <text x="500" y="116" font-family="Instrument Sans, sans-serif" font-size="12" fill="#3d4453">Both can be cut back or withdrawn.</text>
+  <text x="500" y="262" font-family="Instrument Sans, sans-serif" font-size="12" fill="#3d4453">Must be established under the law</text>
+  <text x="500" y="280" font-family="Instrument Sans, sans-serif" font-size="12" fill="#3d4453">of an EU Member State, or covered</text>
+  <text x="500" y="298" font-family="Instrument Sans, sans-serif" font-size="12" fill="#3d4453">by an EU agreement (no China).</text>
+</svg>
