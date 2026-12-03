@@ -5,6 +5,7 @@
 ## Primary Pages
 - [Home](https://www.panpantechnology.com/)
 - [Products](https://www.panpantechnology.com/products/)
+- [Outdoor Sweeping Robots: 9-model range and comparison](https://www.panpantechnology.com/products/outdoor-sweeping-robot/)
 - [Product ACR-1290 Four-in-One Patrol Sweeper](https://www.panpantechnology.com/products/acr-1290/)
 - [Product ACR-1300 Outdoor Sweeper](https://www.panpantechnology.com/products/acr-1300/)
 - [Product ACR-1330 Outdoor Sweeper](https://www.panpantechnology.com/products/acr-1330/)
@@ -69,6 +70,7 @@
 - [Blog Hotel & Hospitality Cleaning Robots: What They Do, Where They Fit and How to Roll Them Out](https://www.panpantechnology.com/blog/hotel-cleaning-robot/)
 - [Blog Commercial Mopping Robot Buyer Guide](https://www.panpantechnology.com/blog/commercial-mopping-robot/)
 - [Blog Outdoor Robot Batteries in Cold Weather](https://www.panpantechnology.com/blog/outdoor-robot-battery-cold-weather/)
+- [Blog Warehouse AMR Navigation Guide](https://www.panpantechnology.com/blog/amr-navigation/)
 - [Blog Heavy-Payload AMRs: How to Choose a 600 kg Robot for Racks, Carts and Pallets](https://www.panpantechnology.com/blog/heavy-payload-amr/)
 - [Solutions](https://www.panpantechnology.com/solutions/)
 - [Solution Retail](https://www.panpantechnology.com/solutions/retail/)

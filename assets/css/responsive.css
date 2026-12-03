@@ -90,8 +90,8 @@ img, video {
   }
 
   p {
-    width: calc(100vw - 48px) !important;
-    max-width: calc(100vw - 48px) !important;
+    width: auto !important;
+    max-width: 100% !important;
     overflow-wrap: break-word !important;
     text-wrap: wrap !important;
   }
@@ -201,7 +201,7 @@ details.faq-fold .faq-a {
   }
 
   p {
-    width: calc(100vw - 40px) !important;
-    max-width: calc(100vw - 40px) !important;
+    width: auto !important;
+    max-width: 100% !important;
   }
 }
