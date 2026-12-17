@@ -134,7 +134,7 @@
   </url>
   <url>
     <loc>https://www.panpantechnology.com/blog/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -392,7 +392,13 @@
   <url><loc>https://www.panpantechnology.com/blog/facade-cleaning-robot-cost-breakdown/</loc><lastmod>2026-11-08</lastmod></url>
   <url>
     <loc>https://www.panpantechnology.com/blog/facade-cleaning-robot-vs-rope-access/</loc>
-    <lastmod>2026-11-08</lastmod>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.panpantechnology.com/blog/facade-cleaning-robot-adhesion-vacuum-vs-rotor/</loc>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
