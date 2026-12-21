@@ -1,0 +1,157 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 560" width="960" height="560" role="img" aria-labelledby="title desc">
+  <title id="title">Facade Cleaning Robot vs Window Cleaning Drone: Height, Contact Method and Fleet Split</title>
+  <desc id="desc">Engineering comparison of a non-contact window cleaning drone capped around 80 to 120 metres against a rope-suspended rotor-thrust facade cleaning robot reaching up to 300 metres with physical brush and squeegee contact, plus a three-tier fleet allocation guide.</desc>
+  <defs>
+    <style>
+      .bg { fill: #F7F9FC; }
+      .panel { fill: #FFFFFF; stroke: #DCE3EE; stroke-width: 1.5; rx: 14; }
+      .h1 { font-family: 'Space Grotesk', system-ui, -apple-system, sans-serif; font-size: 21px; font-weight: 700; fill: #0B0F1A; }
+      .sub { font-family: 'Instrument Sans', system-ui, -apple-system, sans-serif; font-size: 13px; fill: #526075; }
+      .pt { font-family: 'Space Grotesk', system-ui, -apple-system, sans-serif; font-size: 16px; font-weight: 700; fill: #0B0F1A; }
+      .tag-red { font-family: 'IBM Plex Mono', monospace; font-size: 10.5px; font-weight: 600; fill: #B42318; letter-spacing: 0.04em; }
+      .tag-blue { font-family: 'IBM Plex Mono', monospace; font-size: 10.5px; font-weight: 600; fill: #0E5FD9; letter-spacing: 0.04em; }
+      .tag-teal { font-family: 'IBM Plex Mono', monospace; font-size: 10.5px; font-weight: 600; fill: #0F766E; letter-spacing: 0.04em; }
+      .lbl { font-family: 'Instrument Sans', system-ui, -apple-system, sans-serif; font-size: 12px; font-weight: 600; fill: #1E293B; }
+      .lbl-sm { font-family: 'Instrument Sans', system-ui, -apple-system, sans-serif; font-size: 11px; fill: #475569; }
+      .mono-sm { font-family: 'IBM Plex Mono', monospace; font-size: 10px; font-weight: 600; fill: #475569; }
+      .glass { fill: #E6F0FA; stroke: #8FB3DC; stroke-width: 1.2; }
+      .mullion { fill: #94A3B8; }
+      .pill-red { fill: #FEF2F2; stroke: #FECACA; stroke-width: 1.2; rx: 8; }
+      .pill-blue { fill: #EFF6FF; stroke: #BFDBFE; stroke-width: 1.2; rx: 8; }
+      .tier-card { fill: #FFFFFF; stroke: #DCE3EE; stroke-width: 1.4; rx: 10; }
+    </style>
+  </defs>
+
+  <!-- Canvas -->
+  <rect class="bg" x="0" y="0" width="960" height="560" rx="16"/>
+
+  <!-- Header with generous top breathing room -->
+  <text class="h1" x="36" y="42">Window Cleaning Drone vs Rope-Suspended Facade Cleaning Robot</text>
+  <text class="sub" x="36" y="64">Non-contact chemical spraying (capped at 80–120 m) vs physical brush &amp; squeegee contact (up to 300 m)</text>
+
+  <!-- LEFT PANEL: CLEANING DRONE -->
+  <rect class="panel" x="36" y="84" width="428" height="332" rx="14"/>
+  <rect x="52" y="100" width="176" height="22" rx="6" fill="#FEE4E2"/>
+  <text class="tag-red" x="62" y="115">NON-CONTACT SPRAY</text>
+  <text class="pt" x="52" y="144">Window Cleaning Drone</text>
+  <text class="lbl-sm" x="52" y="162">Free-flying multi-rotor + ground water hose</text>
+
+  <!-- Left Building Cutaway -->
+  <rect class="glass" x="56" y="182" width="62" height="214" rx="2"/>
+  <rect class="mullion" x="56" y="220" width="62" height="4"/>
+  <rect class="mullion" x="56" y="264" width="62" height="4"/>
+  <rect class="mullion" x="56" y="308" width="62" height="4"/>
+  <rect class="mullion" x="56" y="352" width="62" height="4"/>
+  <!-- Dirty runoff streaks on lower panes -->
+  <line x1="72" y1="272" x2="72" y2="390" stroke="#9CA3AF" stroke-width="2" stroke-dasharray="6,4" opacity="0.75"/>
+  <line x1="94" y1="272" x2="94" y2="390" stroke="#9CA3AF" stroke-width="2" stroke-dasharray="5,5" opacity="0.75"/>
+
+  <!-- 80-120 m Ceiling Line -->
+  <line x1="52" y1="210" x2="220" y2="210" stroke="#D94826" stroke-width="1.6" stroke-dasharray="5,4"/>
+  <text class="mono-sm" x="126" y="204" fill="#B42318">80–120 m ceiling</text>
+
+  <!-- Drone Illustration -->
+  <rect x="164" y="246" width="38" height="12" rx="4" fill="#334155"/>
+  <line x1="154" y1="242" x2="174" y2="242" stroke="#0B0F1A" stroke-width="2.5" stroke-linecap="round"/>
+  <line x1="192" y1="242" x2="212" y2="242" stroke="#0B0F1A" stroke-width="2.5" stroke-linecap="round"/>
+  <line x1="164" y1="246" x2="164" y2="242" stroke="#334155" stroke-width="2"/>
+  <line x1="202" y1="246" x2="202" y2="242" stroke="#334155" stroke-width="2"/>
+  <!-- Spray Nozzle & Chemical Mist -->
+  <line x1="164" y1="252" x2="152" y2="252" stroke="#475569" stroke-width="2.5"/>
+  <polygon points="152,252 120,238 120,268" fill="#FCA5A5" opacity="0.45"/>
+  <line x1="150" y1="252" x2="122" y2="246" stroke="#DC2626" stroke-width="1.2" stroke-dasharray="3,3"/>
+  <line x1="150" y1="252" x2="122" y2="258" stroke="#DC2626" stroke-width="1.2" stroke-dasharray="3,3"/>
+  <!-- Hanging Water Hose -->
+  <path d="M 183 258 C 186 310, 174 352, 184 396" fill="none" stroke="#64748B" stroke-width="2.2"/>
+  <text class="mono-sm" x="128" y="392">Hose drag</text>
+
+  <!-- Left 3 Callout Pills (Right column inside left panel) -->
+  <rect class="pill-red" x="234" y="182" width="214" height="62"/>
+  <text class="lbl" x="246" y="203">1. Airspace &amp; hose cap</text>
+  <text class="lbl-sm" x="246" y="220">Hose weight + CBD waivers limit</text>
+  <text class="lbl-sm" x="246" y="235">most jobs to 30–120 m height.</text>
+
+  <rect class="pill-red" x="234" y="254" width="214" height="62"/>
+  <text class="lbl" x="246" y="275">2. Harsh chemicals &amp; streaks</text>
+  <text class="lbl-sm" x="246" y="292">No brush forces strong cleaners,</text>
+  <text class="lbl-sm" x="246" y="307">aging silicone seals &amp; gaskets.</text>
+
+  <rect class="pill-red" x="234" y="326" width="214" height="62"/>
+  <text class="lbl" x="246" y="347">3. Sensor-off crash exposure</text>
+  <text class="lbl-sm" x="246" y="364">Close wall work + gusts raise</text>
+  <text class="lbl-sm" x="246" y="379">hidden year-1 crash losses.</text>
+
+  <!-- RIGHT PANEL: FACADE CLEANING ROBOT -->
+  <rect class="panel" x="496" y="84" width="428" height="332" rx="14"/>
+  <rect x="512" y="100" width="188" height="22" rx="6" fill="#DBEAFE"/>
+  <text class="tag-blue" x="522" y="115">CONTACT BRUSH + SQUEEGEE</text>
+  <text class="pt" x="512" y="144">Facade Cleaning Robot (AFR)</text>
+  <text class="lbl-sm" x="512" y="162">Roof-anchored ropes + positive-pressure rotor thrust</text>
+
+  <!-- Right Tall Tower Cutaway -->
+  <rect class="glass" x="516" y="182" width="66" height="214" rx="2"/>
+  <rect class="mullion" x="516" y="220" width="66" height="5"/>
+  <rect class="mullion" x="516" y="264" width="66" height="5"/>
+  <rect class="mullion" x="516" y="308" width="66" height="5"/>
+  <rect class="mullion" x="516" y="352" width="66" height="5"/>
+  <!-- Roof Parapet & Anchor -->
+  <rect x="512" y="176" width="74" height="8" rx="2" fill="#334155"/>
+  <circle cx="596" cy="180" r="4.5" fill="#0E5FD9"/>
+  <line x1="582" y1="180" x2="596" y2="180" stroke="#0E5FD9" stroke-width="2.5"/>
+  <!-- Dual Safety Rope -->
+  <line x1="596" y1="184" x2="596" y2="394" stroke="#0E5FD9" stroke-width="2.2"/>
+  <line x1="602" y1="184" x2="602" y2="394" stroke="#60A5FA" stroke-width="1.5" stroke-dasharray="4,3"/>
+  <text class="mono-sm" x="610" y="194" fill="#0E5FD9">Dual rope lock</text>
+  <text class="mono-sm" x="610" y="207" fill="#0E5FD9">≤ 300 m</text>
+
+  <!-- Robot Body Pressed Against Glass -->
+  <rect x="582" y="242" width="28" height="46" rx="5" fill="#0E5FD9"/>
+  <!-- Brush & Squeegee Contact Bar -->
+  <rect x="577" y="247" width="6" height="36" rx="2" fill="#0F766E"/>
+  <!-- Inward Thrust Arrows -->
+  <line x1="636" y1="256" x2="616" y2="256" stroke="#0E5FD9" stroke-width="2"/>
+  <polygon points="616,256 623,252 623,260" fill="#0E5FD9"/>
+  <line x1="636" y1="274" x2="616" y2="274" stroke="#0E5FD9" stroke-width="2"/>
+  <polygon points="616,274 623,270 623,278" fill="#0E5FD9"/>
+  <text class="mono-sm" x="612" y="302">Thrust</text>
+  <text class="mono-sm" x="612" y="314">clamping</text>
+  <!-- Clean Glass Sparkle Indicator -->
+  <text class="mono-sm" x="524" y="390" fill="#0F766E">Clean</text>
+
+  <!-- Right 3 Callout Pills -->
+  <rect class="pill-blue" x="694" y="182" width="214" height="62"/>
+  <text class="lbl" x="706" y="203">1. Up to 300 m height</text>
+  <text class="lbl-sm" x="706" y="220">Rope-hung operation avoids</text>
+  <text class="lbl-sm" x="706" y="235">urban CBD flight restrictions.</text>
+
+  <rect class="pill-blue" x="694" y="254" width="214" height="62"/>
+  <text class="lbl" x="706" y="275">2. Brush + purified water</text>
+  <text class="lbl-sm" x="706" y="292">Mechanical scrubbing removes</text>
+  <text class="lbl-sm" x="706" y="307">film without harsh chemicals.</text>
+
+  <rect class="pill-blue" x="694" y="326" width="214" height="62"/>
+  <text class="lbl" x="706" y="347">3. Mechanical safety lock</text>
+  <text class="lbl-sm" x="706" y="364">Power-loss auto-lock on rope;</text>
+  <text class="lbl-sm" x="706" y="379">Beaufort 6 wind limit (AFR-1500).</text>
+
+  <!-- BOTTOM 3-TIER FLEET SPLIT STRIP -->
+  <text class="mono-sm" x="36" y="440" fill="#334155">HYBRID FLEET DECISION SPLIT — MATCH THE TOOL TO THE STRUCTURE</text>
+
+  <rect class="tier-card" x="36" y="450" width="286" height="86"/>
+  <text class="tag-red" x="50" y="470">TIER 1 · &lt;80 M / IRREGULAR</text>
+  <text class="lbl" x="50" y="490">Cleaning Drone</text>
+  <text class="lbl-sm" x="50" y="508">Low-rise glass, curved roofs, quick</text>
+  <text class="lbl-sm" x="50" y="523">rinses where no roof rig exists.</text>
+
+  <rect class="tier-card" x="337" y="450" width="286" height="86"/>
+  <text class="tag-blue" x="351" y="470">TIER 2 · 120–300 M TOWERS</text>
+  <text class="lbl" x="351" y="490">AFR-1500 / AFR-1200</text>
+  <text class="lbl-sm" x="351" y="508">Grade-A curtain walls, hotels, raised</text>
+  <text class="lbl-sm" x="351" y="523">frames (220 mm to &gt;1 m), BMU-ready.</text>
+
+  <rect class="tier-card" x="638" y="450" width="286" height="86"/>
+  <text class="tag-teal" x="652" y="470">TIER 3 · INDUSTRIAL HEAVY DIRT</text>
+  <text class="lbl" x="652" y="490">AFR-0400 Vacuum Climber</text>
+  <text class="lbl-sm" x="652" y="508">Concrete plants, steel silos, barges</text>
+  <text class="lbl-sm" x="652" y="523">needing high-pressure wash/coating.</text>
+</svg>
