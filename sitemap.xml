@@ -134,7 +134,7 @@
   </url>
   <url>
     <loc>https://www.panpantechnology.com/blog/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -361,8 +361,8 @@
   <url><loc>https://www.panpantechnology.com/products/amr-0300/</loc><lastmod>2026-08-17</lastmod></url>
   <url><loc>https://www.panpantechnology.com/products/amr-0600/</loc><lastmod>2026-08-17</lastmod></url>
   <url><loc>https://www.panpantechnology.com/products/asr-0012/</loc><lastmod>2026-10-13</lastmod></url>
-  <url><loc>https://www.panpantechnology.com/products/facade-cleaning-robot/</loc><lastmod>2026-11-17</lastmod></url>
-  <url><loc>https://www.panpantechnology.com/blog/facade-cleaning-robot-market-history/</loc><lastmod>2026-11-08</lastmod></url>
+  <url><loc>https://www.panpantechnology.com/products/facade-cleaning-robot/</loc><lastmod>2026-12-21</lastmod></url>
+  <url><loc>https://www.panpantechnology.com/blog/facade-cleaning-robot-market-history/</loc><lastmod>2026-12-21</lastmod></url>
   <url>
     <loc>https://www.panpantechnology.com/blog/robot-floor-scrubber-roi-calculator/</loc>
     <lastmod>2026-10-05</lastmod>
@@ -389,16 +389,22 @@
   </url>
   <url><loc>https://www.panpantechnology.com/products/ahr-1636/</loc><lastmod>2026-10-13</lastmod></url>
   <url><loc>https://www.panpantechnology.com/products/amc-0010/</loc><lastmod>2026-10-13</lastmod></url>
-  <url><loc>https://www.panpantechnology.com/blog/facade-cleaning-robot-cost-breakdown/</loc><lastmod>2026-11-08</lastmod></url>
+  <url><loc>https://www.panpantechnology.com/blog/facade-cleaning-robot-cost-breakdown/</loc><lastmod>2026-12-21</lastmod></url>
   <url>
     <loc>https://www.panpantechnology.com/blog/facade-cleaning-robot-vs-rope-access/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.panpantechnology.com/blog/facade-cleaning-robot-adhesion-vacuum-vs-rotor/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.panpantechnology.com/blog/facade-cleaning-robot-vs-cleaning-drone/</loc>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
