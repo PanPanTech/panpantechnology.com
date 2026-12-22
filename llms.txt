@@ -27,6 +27,7 @@
 - [Product ACR-0600 Autonomous Floor Scrubbing Robot](https://www.panpantechnology.com/products/acr-0600/)
 - [Product ACR-0670 High-Suction Sweeping & Vacuum Robot](https://www.panpantechnology.com/products/acr-0670/)
 - [Product ACR-0800 Autonomous Ride-On Floor Scrubber](https://www.panpantechnology.com/products/acr-0800/)
+- [Product ABR-1300 Electric Beach Cleaning Robot](https://www.panpantechnology.com/products/abr-1300/)
 - [Product ACR-1200 Outdoor Autonomous Sweeping Robot](https://www.panpantechnology.com/products/acr-1200/)
 - [Product ACR-1800 Autonomous Outdoor Sweeping Robot](https://www.panpantechnology.com/products/acr-1800/)
 - [Product AMR-0300 Industrial Transport Robot, 300 kg](https://www.panpantechnology.com/products/amr-0300/)
