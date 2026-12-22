@@ -90,6 +90,18 @@
 - [Partner Program](https://www.panpantechnology.com/partners/)
 - [Resources](https://www.panpantechnology.com/resources/)
 
+## Spanish (ES) Core Pages
+- [Inicio PanPanTech (ES)](https://www.panpantechnology.com/es/)
+- [Robots de limpieza de fachadas (ES)](https://www.panpantechnology.com/es/products/facade-cleaning-robot/)
+- [AFR-1500 Limpieza de fachadas de gran altura (ES)](https://www.panpantechnology.com/es/products/afr-1500/)
+- [AFR-1200 Robot suspendido de 22 kg (ES)](https://www.panpantechnology.com/es/products/afr-1200/)
+- [AFR-0400 Robot trepador industrial por vacío (ES)](https://www.panpantechnology.com/es/products/afr-0400/)
+- [Barredoras autónomas para exteriores (ES)](https://www.panpantechnology.com/es/products/outdoor-sweeping-robot/)
+- [ABR-1300 Máquina limpiaplayas eléctrica (ES)](https://www.panpantechnology.com/es/products/abr-1300/)
+- [Blog ¿Dron o robot para limpiar fachadas? (ES)](https://www.panpantechnology.com/es/blog/facade-cleaning-robot-vs-cleaning-drone/)
+- [Blog Robots limpiacristales para edificios (ES)](https://www.panpantechnology.com/es/blog/best-robotic-window-cleaner/)
+- [Solicitar propuesta técnica (ES)](https://www.panpantechnology.com/es/request-a-quote/)
+
 ## Brand Relationships
 - AiEinkSmart: electronic shelf labels and e-paper retail signage.
 - Pyroglaux: privacy-compliant retail footfall analytics.
