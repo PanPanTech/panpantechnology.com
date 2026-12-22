@@ -17,6 +17,69 @@
   "use strict";
   const inquiryEndpoint = "https://inquiry.panpantechnology.com/api/inquiries";
   const salesEmail = "info@panpantechnology.com";
+  const pageLang = (document.documentElement.lang || "en").toLowerCase().slice(0, 2);
+  const isEs = pageLang === "es";
+  const esMappedRoutes = new Set([
+    "/",
+    "/products/facade-cleaning-robot/",
+    "/products/afr-1500/",
+    "/products/afr-1200/",
+    "/products/afr-0400/",
+    "/products/outdoor-sweeping-robot/",
+    "/products/abr-1300/",
+    "/blog/facade-cleaning-robot-vs-cleaning-drone/",
+    "/blog/best-robotic-window-cleaner/",
+    "/request-a-quote/"
+  ]);
+
+  function normalizeRoute(pathname) {
+    let p = (pathname || "/").replace(/index\.html$/i, "");
+    if (!p.startsWith("/")) p = "/" + p;
+    if (!p.endsWith("/")) p += "/";
+    return p;
+  }
+
+  function initLanguageSwitcher() {
+    if (document.querySelector(".ppt-lang-switch")) return;
+    const headerContainer =
+      document.querySelector("header .wrap") ||
+      document.querySelector("header .nav-inner") ||
+      document.querySelector("header > div");
+    if (!headerContainer) return;
+
+    const current = normalizeRoute(window.location.pathname);
+    const inEs = current === "/es/" || current.startsWith("/es/");
+    const baseRoute = inEs ? normalizeRoute(current.slice(3) || "/") : current;
+    const enHref = baseRoute;
+    const esHref = esMappedRoutes.has(baseRoute) ? (baseRoute === "/" ? "/es/" : "/es" + baseRoute) : "/es/";
+
+    if (!document.getElementById("ppt-lang-switch-styles")) {
+      const style = document.createElement("style");
+      style.id = "ppt-lang-switch-styles";
+      style.textContent =
+        ".ppt-lang-switch{display:inline-flex;align-items:center;gap:2px;padding:3px;border-radius:999px;border:1px solid #d8dde6;background:#fff;font-family:'IBM Plex Mono',monospace;font-size:11.5px;font-weight:600;line-height:1;flex-shrink:0}" +
+        ".ppt-lang-switch a{padding:6px 9px;border-radius:999px;text-decoration:none;color:#526075;transition:background 150ms,color 150ms}" +
+        ".ppt-lang-switch a:hover{color:#0b0f1a}" +
+        ".ppt-lang-switch a.is-active{background:#0b0f1a;color:#fff}" +
+        "@media (max-width:900px){.ppt-lang-switch{margin-left:auto;margin-right:8px}}";
+      document.head.append(style);
+    }
+
+    const switcher = document.createElement("div");
+    switcher.className = "ppt-lang-switch";
+    switcher.setAttribute("role", "navigation");
+    switcher.setAttribute("aria-label", inEs ? "Selector de idioma" : "Language selector");
+    switcher.innerHTML =
+      '<a href="' + enHref + '" hreflang="en"' + (!inEs ? ' class="is-active" aria-current="true"' : "") + '>EN</a>' +
+      '<a href="' + esHref + '" hreflang="es"' + (inEs ? ' class="is-active" aria-current="true"' : "") + '>ES</a>';
+
+    const cta = headerContainer.querySelector(".btn-quote, .pill-btn, span:last-child");
+    if (cta && cta.parentElement === headerContainer) {
+      headerContainer.insertBefore(switcher, cta);
+    } else {
+      headerContainer.appendChild(switcher);
+    }
+  }
   const heroSlides = [
     {
       tag: "01 Retail Tech",
@@ -151,6 +214,7 @@
       lead_brand: "PanPanTech",
       site_domain: window.location.hostname,
       page_url: window.location.href,
+      source_page: window.location.pathname,
       page_title: document.title,
       language: document.documentElement.lang || navigator.language || "en",
       market: "global",
@@ -234,6 +298,15 @@
     if (interestParam && interestInput && !interestInput.value) {
       interestInput.value = interestParam.slice(0, 120);
     }
+    const emailInput = form.querySelector("input[type='email']");
+    if (isEs && emailInput) {
+      emailInput.addEventListener("invalid", () => {
+        emailInput.setCustomValidity("Indique un correo electrónico válido.");
+      });
+      emailInput.addEventListener("input", () => {
+        emailInput.setCustomValidity("");
+      });
+    }
     form.addEventListener("submit", async (event) => {
       event.preventDefault();
       if (form.reportValidity && !form.reportValidity()) return;
@@ -253,16 +326,16 @@
       const originalLabel = button ? button.textContent : "";
       if (button) {
         button.disabled = true;
-        button.textContent = "Sending...";
+        button.textContent = isEs ? "Enviando..." : "Sending...";
       }
       try {
         await submitInquiry(payload);
         trackLead(payload, "form");
-        setFormMessage(form, "Submitted. PanPanTech will contact you soon.", false);
+        setFormMessage(form, isEs ? "Solicitud enviada. PanPanTech se pondrá en contacto con usted pronto." : "Submitted. PanPanTech will contact you soon.", false);
         form.reset();
       } catch (error) {
         console.error("[PanPanTech inquiry failed]", error);
-        setFormMessage(form, "Online submission is temporarily unavailable. Opening email fallback.", true);
+        setFormMessage(form, isEs ? "El envío en línea no está disponible en este momento. Abriendo su cliente de correo." : "Online submission is temporarily unavailable. Opening email fallback.", true);
         trackLead(payload, "email_fallback");
         window.setTimeout(() => {
           window.location.href = mailtoUrl(payload);
@@ -476,6 +549,7 @@
     videos.forEach((video) => observer.observe(video));
   }
 
+  initLanguageSwitcher();
   initArticleShare();
   initializeHeroCarousel();
   initVisibleAutoplay();
