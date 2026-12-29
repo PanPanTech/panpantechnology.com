@@ -19,7 +19,8 @@
   const salesEmail = "info@panpantechnology.com";
   const pageLang = (document.documentElement.lang || "en").toLowerCase().slice(0, 2);
   const isEs = pageLang === "es";
-  const esMappedRoutes = new Set([
+  const isDe = pageLang === "de";
+  const localizedRoutes = new Set([
     "/",
     "/products/facade-cleaning-robot/",
     "/products/afr-1500/",
@@ -48,32 +49,44 @@
     if (!headerContainer) return;
 
     const current = normalizeRoute(window.location.pathname);
-    const inEs = current === "/es/" || current.startsWith("/es/");
-    const baseRoute = inEs ? normalizeRoute(current.slice(3) || "/") : current;
+    const activeLang =
+      current === "/es/" || current.startsWith("/es/")
+        ? "es"
+        : current === "/de/" || current.startsWith("/de/")
+          ? "de"
+          : "en";
+    const baseRoute = activeLang === "en" ? current : normalizeRoute(current.slice(3) || "/");
     const enHref = baseRoute;
-    const esHref = esMappedRoutes.has(baseRoute) ? (baseRoute === "/" ? "/es/" : "/es" + baseRoute) : "/es/";
+    const esHref = localizedRoutes.has(baseRoute) ? (baseRoute === "/" ? "/es/" : "/es" + baseRoute) : "/es/";
+    const deHref = localizedRoutes.has(baseRoute) ? (baseRoute === "/" ? "/de/" : "/de" + baseRoute) : "/de/";
 
     if (!document.getElementById("ppt-lang-switch-styles")) {
       const style = document.createElement("style");
       style.id = "ppt-lang-switch-styles";
       style.textContent =
         ".ppt-lang-switch{display:inline-flex;align-items:center;gap:2px;padding:3px;border-radius:999px;border:1px solid #d8dde6;background:#fff;font-family:'IBM Plex Mono',monospace;font-size:11.5px;font-weight:600;line-height:1;flex-shrink:0}" +
-        ".ppt-lang-switch a{padding:6px 9px;border-radius:999px;text-decoration:none;color:#526075;transition:background 150ms,color 150ms}" +
+        ".ppt-lang-switch a{display:inline-flex !important;align-items:center;justify-content:center;padding:6px 8px;border-radius:999px;text-decoration:none;color:#526075;transition:background 150ms,color 150ms}" +
         ".ppt-lang-switch a:hover{color:#0b0f1a}" +
         ".ppt-lang-switch a.is-active{background:#0b0f1a;color:#fff}" +
-        "@media (max-width:900px){.ppt-lang-switch{margin-left:auto;margin-right:8px}}";
+        "@media (max-width:900px){.ppt-lang-switch{margin-left:auto;margin-right:0}}";
       document.head.append(style);
     }
 
     const switcher = document.createElement("div");
     switcher.className = "ppt-lang-switch";
     switcher.setAttribute("role", "navigation");
-    switcher.setAttribute("aria-label", inEs ? "Selector de idioma" : "Language selector");
+    switcher.setAttribute(
+      "aria-label",
+      activeLang === "es" ? "Selector de idioma" : activeLang === "de" ? "Sprachauswahl" : "Language selector"
+    );
     switcher.innerHTML =
-      '<a href="' + enHref + '" hreflang="en"' + (!inEs ? ' class="is-active" aria-current="true"' : "") + '>EN</a>' +
-      '<a href="' + esHref + '" hreflang="es"' + (inEs ? ' class="is-active" aria-current="true"' : "") + '>ES</a>';
+      '<a href="' + enHref + '" hreflang="en"' + (activeLang === "en" ? ' class="is-active" aria-current="true"' : "") + '>EN</a>' +
+      '<a href="' + esHref + '" hreflang="es"' + (activeLang === "es" ? ' class="is-active" aria-current="true"' : "") + '>ES</a>' +
+      '<a href="' + deHref + '" hreflang="de"' + (activeLang === "de" ? ' class="is-active" aria-current="true"' : "") + '>DE</a>';
 
-    const cta = headerContainer.querySelector(".btn-quote, .pill-btn, span:last-child");
+    const cta = headerContainer.querySelector(
+      ":scope > .btn-quote, :scope > .pill-btn, :scope > .pill-active, :scope > a[href*='/request-a-quote/'], :scope > span"
+    );
     if (cta && cta.parentElement === headerContainer) {
       headerContainer.insertBefore(switcher, cta);
     } else {
@@ -299,9 +312,11 @@
       interestInput.value = interestParam.slice(0, 120);
     }
     const emailInput = form.querySelector("input[type='email']");
-    if (isEs && emailInput) {
+    if ((isEs || isDe) && emailInput) {
       emailInput.addEventListener("invalid", () => {
-        emailInput.setCustomValidity("Indique un correo electrónico válido.");
+        emailInput.setCustomValidity(
+          isEs ? "Indique un correo electrónico válido." : "Bitte geben Sie eine gültige E-Mail-Adresse ein."
+        );
       });
       emailInput.addEventListener("input", () => {
         emailInput.setCustomValidity("");
@@ -326,16 +341,32 @@
       const originalLabel = button ? button.textContent : "";
       if (button) {
         button.disabled = true;
-        button.textContent = isEs ? "Enviando..." : "Sending...";
+        button.textContent = isEs ? "Enviando..." : isDe ? "Wird gesendet..." : "Sending...";
       }
       try {
         await submitInquiry(payload);
         trackLead(payload, "form");
-        setFormMessage(form, isEs ? "Solicitud enviada. PanPanTech se pondrá en contacto con usted pronto." : "Submitted. PanPanTech will contact you soon.", false);
+        setFormMessage(
+          form,
+          isEs
+            ? "Solicitud enviada. PanPanTech se pondrá en contacto con usted pronto."
+            : isDe
+              ? "Anfrage gesendet. PanPanTech meldet sich in Kürze bei Ihnen."
+              : "Submitted. PanPanTech will contact you soon.",
+          false
+        );
         form.reset();
       } catch (error) {
         console.error("[PanPanTech inquiry failed]", error);
-        setFormMessage(form, isEs ? "El envío en línea no está disponible en este momento. Abriendo su cliente de correo." : "Online submission is temporarily unavailable. Opening email fallback.", true);
+        setFormMessage(
+          form,
+          isEs
+            ? "El envío en línea no está disponible en este momento. Abriendo su cliente de correo."
+            : isDe
+              ? "Die Online-Übermittlung ist derzeit nicht verfügbar. Ihr E-Mail-Programm wird geöffnet."
+              : "Online submission is temporarily unavailable. Opening email fallback.",
+          true
+        );
         trackLead(payload, "email_fallback");
         window.setTimeout(() => {
           window.location.href = mailtoUrl(payload);
