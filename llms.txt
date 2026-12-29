@@ -102,6 +102,18 @@
 - [Blog Robots limpiacristales para edificios (ES)](https://www.panpantechnology.com/es/blog/best-robotic-window-cleaner/)
 - [Solicitar propuesta técnica (ES)](https://www.panpantechnology.com/es/request-a-quote/)
 
+## German (DE) Core Pages
+- [Startseite PanPanTech (DE)](https://www.panpantechnology.com/de/)
+- [Fassadenreinigungsroboter im Überblick (DE)](https://www.panpantechnology.com/de/products/facade-cleaning-robot/)
+- [AFR-1500 Fassadenroboter für Hochhäuser (DE)](https://www.panpantechnology.com/de/products/afr-1500/)
+- [AFR-1200 Seilgeführter Fassadenroboter 22 kg (DE)](https://www.panpantechnology.com/de/products/afr-1200/)
+- [AFR-0400 Kletterroboter mit Unterdruckhaftung (DE)](https://www.panpantechnology.com/de/products/afr-0400/)
+- [Autonome Kehrmaschinen für Außenbereiche (DE)](https://www.panpantechnology.com/de/products/outdoor-sweeping-robot/)
+- [ABR-1300 Elektrische Strandreinigungsmaschine (DE)](https://www.panpantechnology.com/de/products/abr-1300/)
+- [Ratgeber Drohne oder Fassadenroboter (DE)](https://www.panpantechnology.com/de/blog/facade-cleaning-robot-vs-cleaning-drone/)
+- [Ratgeber Fensterreinigungsroboter für Gewerbe und Hochhäuser (DE)](https://www.panpantechnology.com/de/blog/best-robotic-window-cleaner/)
+- [Angebot und Objektprüfung anfordern (DE)](https://www.panpantechnology.com/de/request-a-quote/)
+
 ## Brand Relationships
 - AiEinkSmart: electronic shelf labels and e-paper retail signage.
 - Pyroglaux: privacy-compliant retail footfall analytics.
